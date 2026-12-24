@@ -1,0 +1,12 @@
+name: obfuscate
+version: 1.0.0
+main: me.obfuscate.ObfuscatePlugin
+api-version: '26.3'
+commands:
+  obfuscate:
+    description: Toggle a scrambled name
+    usage: /obfuscate
+    permission: obfuscate.use
+permissions:
+  obfuscate.use:
+    default: op
